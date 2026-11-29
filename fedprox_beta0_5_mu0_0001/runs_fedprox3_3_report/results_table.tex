@@ -1,0 +1,7 @@
+\begin{tabular}{lcccccccccccccccccc}
+\hline
+Configuration & seeds & Best val. acc. (%) & Test acc. @best-val ckpt (%) & Test acc. last round (%) & Best round & Mean update norm & Mean pairwise cosine & Update dispersion & Loss gap (global-local) & Round time (s) & Total comm. (GB) & TAR@FAR=1e-4 (test) (%) & TAR@FAR=1e-3 (test) (%) & TAR@FAR=1e-2 (test) (%) & EER (test) (%) & Rank-1 (test) (%) & Rank-5 (test) (%) & Open-set TPIR@FPIR=1e-2 (test) (%) \\
+\hline
+fedprox (mu=0.0001), non-IID beta=0.5, 5 clients & 5 & 91.22 $\pm$ 0.22 [$\pm$0.27] & 91.33 $\pm$ 0.22 [$\pm$0.27] & 90.93 $\pm$ 0.60 [$\pm$0.74] & 47.20 $\pm$ 1.92 [$\pm$2.39] & 37.49 $\pm$ 0.48 [$\pm$0.59] & 0.05 $\pm$ 0.00 [$\pm$0.00] & 0.68 $\pm$ 0.00 [$\pm$0.00] & -0.13 $\pm$ 0.63 [$\pm$0.78] & 742.10 $\pm$ 14.40 [$\pm$17.88] & 42.86 $\pm$ 0.46 [$\pm$0.57] & 40.98 $\pm$ 1.27 [$\pm$1.57] & 61.56 $\pm$ 1.30 [$\pm$1.61] & 81.92 $\pm$ 0.79 [$\pm$0.98] & 6.22 $\pm$ 0.23 [$\pm$0.28] & 79.38 $\pm$ 0.29 [$\pm$0.36] & 90.36 $\pm$ 0.21 [$\pm$0.26] & 41.73 $\pm$ 1.04 [$\pm$1.29] \\
+\hline
+\end{tabular}
